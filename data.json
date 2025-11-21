@@ -1,0 +1,413 @@
+[
+  {
+    "nome": "JavaScript",
+    "descricao": "JavaScript é uma linguagem de programação leve, interpretada e baseada em objetos. É amplamente utilizada para desenvolvimento web, permitindo a criação de páginas interativas e dinâmicas.",
+    "ano_criacao": "1995",
+    "link": "https://developer.mozilla.org/pt-BR/docs/Web/JavaScript",
+    "tags": [
+      "linguagem de programação",
+      "frontend",
+      "web"
+    ]
+  },
+  {
+    "nome": "Python",
+    "descricao": "Python é uma linguagem de programação de alto nível, interpretada e de propósito geral. É conhecida por sua sintaxe clara e legibilidade, sendo amplamente utilizada em desenvolvimento web, ciência de dados, automação e muito mais.",
+    "ano_criacao": "1991",
+    "link": "https://docs.python.org/pt-br/3/",
+    "tags": [
+      "linguagem de programação",
+      "backend",
+      "data science"
+    ]
+  },
+  {
+    "nome": "Cobol",
+    "descricao": "Cobol é uma linguagem de programação de alto nível desenvolvida em 1959, voltada para aplicações de negócios e processamento de grandes volumes de dados.",
+    "ano_criacao": "1959",
+    "link": "https://www.ibm.com/docs/pt-br/i/7.4.0?topic=languages-cobol",
+    "tags": [
+      "linguagem de programação",
+      "backend",
+      "legado"
+    ]
+  },
+  {
+    "nome": "Java",
+    "descricao": "Java é uma linguagem de programação orientada a objetos, de propósito geral, concorrente e baseada em classes. É uma das linguagens mais populares do mundo, especialmente para aplicações cliente-servidor web.",
+    "ano_criacao": "1995",
+    "link": "https://docs.oracle.com/en/java/",
+    "tags": [
+      "linguagem de programação",
+      "backend",
+      "enterprise"
+    ]
+  },
+  {
+    "nome": "C#",
+    "descricao": "C# (pronuncia-se 'C sharp') é uma linguagem de programação moderna, orientada a objetos e de tipo seguro, desenvolvida pela Microsoft como parte da sua plataforma .NET.",
+    "ano_criacao": "2000",
+    "link": "https://docs.microsoft.com/pt-br/dotnet/csharp/",
+    "tags": [
+      "linguagem de programação",
+      "backend",
+      ".net"
+    ]
+  },
+  {
+    "nome": "PHP",
+    "descricao": "PHP é uma linguagem de script de código aberto de uso geral, especialmente adequada para o desenvolvimento web e que pode ser embutida em HTML.",
+    "ano_criacao": "1995",
+    "link": "https://www.php.net/manual/pt_BR/",
+    "tags": [
+      "linguagem de programação",
+      "backend",
+      "web"
+    ]
+  },
+  {
+    "nome": "C++",
+    "descricao": "C++ é uma linguagem de programação de propósito geral, de médio nível, com suporte para programação orientada a objetos, imperativa e genérica. É uma extensão da linguagem C.",
+    "ano_criacao": "1985",
+    "link": "https://docs.microsoft.com/pt-br/cpp/",
+    "tags": [
+      "linguagem de programação",
+      "systems",
+      "performance"
+    ]
+  },
+  {
+    "nome": "TypeScript",
+    "descricao": "TypeScript é um superconjunto de JavaScript que adiciona tipagem estática opcional à linguagem. É desenvolvido e mantido pela Microsoft.",
+    "ano_criacao": "2012",
+    "link": "https://www.typescriptlang.org/pt/docs/",
+    "tags": [
+      "linguagem de programação",
+      "frontend",
+      "javascript"
+    ]
+  },
+  {
+    "nome": "Swift",
+    "descricao": "Swift é uma linguagem de programação poderosa e intuitiva para macOS, iOS, watchOS e tvOS. Desenvolvida pela Apple, é projetada para dar aos desenvolvedores mais liberdade do que nunca.",
+    "ano_criacao": "2014",
+    "link": "https://docs.swift.org/swift-book/documentation/the-swift-programming-language/",
+    "tags": [
+      "linguagem de programação",
+      "mobile",
+      "apple"
+    ]
+  },
+  {
+    "nome": "Go",
+    "descricao": "Go (ou Golang) é uma linguagem de programação de código aberto desenvolvida pelo Google. É compilada, concorrente e possui uma sintaxe semelhante à da linguagem C.",
+    "ano_criacao": "2009",
+    "link": "https://go.dev/doc/",
+    "tags": [
+      "linguagem de programação",
+      "backend",
+      "concorrência"
+    ]
+  },
+  {
+    "nome": "Rust",
+    "descricao": "Linguagem de programação focada em performance e segurança, especialmente na manipulação de memória, garantida pelo seu sistema de posse (ownership).",
+    "ano_criacao": "2010",
+    "link": "https://www.rust-lang.org/",
+    "tags": [
+      "linguagem de programação",
+      "sistemas",
+      "performance",
+      "backend"
+    ]
+  },
+  {
+    "nome": "Kotlin",
+    "descricao": "Linguagem de programação estaticamente tipada que roda na JVM, conhecida por sua concisão e é a linguagem preferida para o desenvolvimento Android moderno.",
+    "ano_criacao": "2011",
+    "link": "https://kotlinlang.org/",
+    "tags": [
+      "linguagem de programação",
+      "android",
+      "backend",
+      "jvm"
+    ]
+  },
+  {
+    "nome": "Scala",
+    "descricao": "Linguagem que combina paradigmas funcional e orientado a objetos, executada na JVM, muito usada em sistemas distribuídos e Big Data.",
+    "ano_criacao": "2004",
+    "link": "https://www.scala-lang.org/",
+    "tags": [
+      "linguagem de programação",
+      "jvm",
+      "big data",
+      "funcional"
+    ]
+  },
+  {
+    "nome": "Dart",
+    "descricao": "Linguagem de programação otimizada para cliente, desenvolvida pelo Google, usada principalmente em conjunto com o framework Flutter.",
+    "ano_criacao": "2011",
+    "link": "https://dart.dev/",
+    "tags": [
+      "linguagem de programação",
+      "mobile",
+      "frontend",
+      "flutter"
+    ]
+  },
+  {
+    "nome": "React",
+    "descricao": "Biblioteca declarativa e eficiente para construir interfaces de usuário baseadas em componentes, mantida pelo Facebook (Meta).",
+    "ano_criacao": "2013",
+    "link": "https://reactjs.org/",
+    "tags": [
+      "biblioteca",
+      "frontend",
+      "componentes",
+      "ui/ux",
+      "spa"
+    ]
+  },
+  {
+    "nome": "Angular",
+    "descricao": "Framework abrangente de código aberto mantido pelo Google para construir aplicações web complexas de página única (SPA).",
+    "ano_criacao": "2016",
+    "link": "https://angular.io/",
+    "tags": [
+      "framework",
+      "frontend",
+      "spa",
+      "google"
+    ]
+  },
+  {
+    "nome": "Vue.js",
+    "descricao": "Framework progressivo para construir interfaces de usuário, conhecido por sua facilidade de integração e reatividade.",
+    "ano_criacao": "2014",
+    "link": "https://vuejs.org/",
+    "tags": [
+      "framework",
+      "frontend",
+      "reatividade",
+      "componentes"
+    ]
+  },
+  {
+    "nome": "Next.js",
+    "descricao": "Framework de React para produção que oferece renderização do lado do servidor (SSR) e geração estática de sites (SSG) de forma nativa.",
+    "ano_criacao": "2016",
+    "link": "https://nextjs.org/",
+    "tags": [
+      "framework",
+      "ssr",
+      "frontend",
+      "fullstack"
+    ]
+  },
+  {
+    "nome": "Node.js",
+    "descricao": "Ambiente de execução assíncrono e orientado a eventos que permite executar código fora do navegador, comumente usado para backend escalável.",
+    "ano_criacao": "2009",
+    "link": "https://nodejs.org/",
+    "tags": [
+      "runtime",
+      "backend",
+      "servidor",
+      "event-driven"
+    ]
+  },
+  {
+    "nome": "PostgreSQL",
+    "descricao": "Sistema de banco de dados relacional objeto-orientado, conhecido por sua robustez, conformidade com padrões SQL e capacidade de extensibilidade.",
+    "ano_criacao": "1996",
+    "link": "https://www.postgresql.org/",
+    "tags": [
+      "banco de dados",
+      "relacional",
+      "sql",
+      "open source"
+    ]
+  },
+  {
+    "nome": "MongoDB",
+    "descricao": "Banco de dados NoSQL orientado a documentos que armazena dados em documentos BSON flexíveis, ideal para esquemas em constante mudança.",
+    "ano_criacao": "2009",
+    "link": "https://www.mongodb.com/",
+    "tags": [
+      "banco de dados",
+      "nosql",
+      "documento",
+      "escalabilidade"
+    ]
+  },
+  {
+    "nome": "Redis",
+    "descricao": "Servidor de estrutura de dados em memória de código aberto, usado como cache, broker de mensagens e banco de dados key-value de alta velocidade.",
+    "ano_criacao": "2009",
+    "link": "https://redis.io/",
+    "tags": [
+      "banco de dados",
+      "cache",
+      "em memória",
+      "key-value"
+    ]
+  },
+  {
+    "nome": "Docker",
+    "descricao": "Plataforma que facilita a criação, implantação e execução de aplicações usando containers leves e isolados.",
+    "ano_criacao": "2013",
+    "link": "https://www.docker.com/",
+    "tags": [
+      "containerização",
+      "devops",
+      "ferramenta",
+      "virtualização"
+    ]
+  },
+  {
+    "nome": "Kubernetes",
+    "descricao": "Sistema de código aberto para automatizar a implantação, escalonamento e gerenciamento de aplicações em containers, originalmente desenvolvido pelo Google.",
+    "ano_criacao": "2014",
+    "link": "https://kubernetes.io/",
+    "tags": [
+      "orquestração",
+      "devops",
+      "cloud",
+      "containers"
+    ]
+  },
+  {
+    "nome": "Terraform",
+    "descricao": "Ferramenta de Infraestrutura como Código (IaC) da HashiCorp, permitindo definir e provisionar recursos de infraestrutura em multi-cloud.",
+    "ano_criacao": "2014",
+    "link": "https://www.terraform.io/",
+    "tags": [
+      "iac",
+      "devops",
+      "cloud",
+      "provisionamento"
+    ]
+  },
+  {
+    "nome": "Git",
+    "descricao": "Sistema de controle de versão distribuído amplamente utilizado para rastrear mudanças no código-fonte durante o desenvolvimento de software.",
+    "ano_criacao": "2005",
+    "link": "https://git-scm.com/",
+    "tags": [
+      "controle de versão",
+      "ferramenta",
+      "colaboração",
+      "scm"
+    ]
+  },
+  {
+    "nome": "AWS Lambda",
+    "descricao": "Serviço de computação serverless da Amazon Web Services (AWS) que executa código em resposta a eventos sem gerenciar servidores.",
+    "ano_criacao": "2014",
+    "link": "https://aws.amazon.com/lambda/",
+    "tags": [
+      "serverless",
+      "cloud computing",
+      "aws",
+      "função"
+    ]
+  },
+  {
+    "nome": "GraphQL",
+    "descricao": "Linguagem de consulta para APIs desenvolvida pelo Facebook (Meta), oferecendo uma forma eficiente de solicitar exatamente os dados necessários.",
+    "ano_criacao": "2015",
+    "link": "https://graphql.org/",
+    "tags": [
+      "api",
+      "query language",
+      "backend",
+      "dados"
+    ]
+  },
+  {
+    "nome": "Svelte",
+    "descricao": "Framework de UI que atua como um compilador, transformando código declarativo em Vanilla JS de alto desempenho na etapa de build.",
+    "ano_criacao": "2016",
+    "link": "https://svelte.dev/",
+    "tags": [
+      "framework",
+      "compilador",
+      "frontend",
+      "reatividade"
+    ]
+  },
+  {
+    "nome": "Django",
+    "descricao": "Framework web de alto nível que incentiva o desenvolvimento rápido e um design limpo, focado no princípio 'Don't Repeat Yourself' (DRY).",
+    "ano_criacao": "2005",
+    "link": "https://www.djangoproject.com/",
+    "tags": [
+      "framework web",
+      "backend",
+      "orm",
+      "mvc"
+    ]
+  },
+  {
+    "nome": "Spring Boot",
+    "descricao": "Extensão do framework Spring que simplifica a criação de aplicações autônomas, prontas para produção, com configuração mínima.",
+    "ano_criacao": "2014",
+    "link": "https://spring.io/projects/spring-boot",
+    "tags": [
+      "framework",
+      "backend",
+      "microsserviços",
+      "jvm"
+    ]
+  },
+  {
+    "nome": "Apache Kafka",
+    "descricao": "Plataforma de streaming de eventos distribuída de alta vazão, usada para construir pipelines de dados em tempo real e aplicações de streaming.",
+    "ano_criacao": "2011",
+    "link": "https://kafka.apache.org/",
+    "tags": [
+      "streaming",
+      "mensageria",
+      "big data",
+      "distribuído"
+    ]
+  },
+  {
+    "nome": "WebAssembly",
+    "descricao": "Formato de instrução binária de baixo nível que executa em navegadores e outros runtimes, permitindo performance quase nativa na web.",
+    "ano_criacao": "2017",
+    "link": "https://webassembly.org/",
+    "tags": [
+      "web",
+      "performance",
+      "padrão",
+      "compilação"
+    ]
+  },
+  {
+    "nome": "HTML5",
+    "descricao": "Quinta e atual grande revisão do padrão HTML, introduzindo novos elementos semânticos e APIs para multimídia e armazenamento local.",
+    "ano_criacao": "2008",
+    "link": "https://html.spec.whatwg.org/multipage/",
+    "tags": [
+      "linguagem de marcação",
+      "frontend",
+      "web",
+      "padrão"
+    ]
+  },
+  {
+    "nome": "CSS3",
+    "descricao": "A versão mais recente das Folhas de Estilo em Cascata, que introduziu modularização, Flexbox, Grid Layout e animações.",
+    "ano_criacao": "1999",
+    "link": "https://www.w3.org/Style/CSS/",
+    "tags": [
+      "folha de estilos",
+      "frontend",
+      "design",
+      "layout"
+    ]
+  }
+]
